@@ -1,0 +1,8 @@
++facebook.com/*+
++instagram.com/*+
++reddit.com/*+
+duckduckgo.com/?t=h_&q=*+memes*
+facebook.com
+google.com/search*q=*+memes*
+instagram.com
+reddit.com
