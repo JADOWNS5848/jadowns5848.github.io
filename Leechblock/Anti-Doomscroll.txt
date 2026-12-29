@@ -1,6 +1,6 @@
 +facebook.com/*+
 +instagram.com/*+
-+reddit.com/*+
++reddit.com/r/*+/*+
 duckduckgo.com/?t=h_&q=*+memes*
 facebook.com
 google.com/search*q=*+memes*
